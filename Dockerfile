@@ -1,8 +1,9 @@
-FROM php:8.3-apache
+FROM php:8.4-apache
 
 RUN apt-get update && apt-get install -y \
-    git unzip libzip-dev libpng-dev libonig-dev libxml2-dev libpq-dev libsqlite3-dev \
-    && docker-php-ext-install pdo_mysql pdo_pgsql pdo_sqlite mbstring xml bcmath zip
+    git unzip libzip-dev libpng-dev libjpeg-dev libfreetype6-dev libicu-dev libonig-dev libxml2-dev libpq-dev libsqlite3-dev \
+    && docker-php-ext-configure gd --with-freetype --with-jpeg \
+    && docker-php-ext-install pdo_mysql pdo_pgsql pdo_sqlite mbstring xml bcmath zip intl gd
 
 RUN a2enmod rewrite
 
@@ -16,7 +17,7 @@ COPY --from=composer:latest /usr/bin/composer /usr/bin/composer
 WORKDIR /var/www/html
 COPY . .
 
-RUN composer install --no-dev --optimize-autoloader --no-interaction
+RUN composer install --optimize-autoloader --no-interaction --ignore-platform-reqs
 
 RUN mkdir -p database storage/framework/sessions storage/framework/views storage/framework/cache bootstrap/cache \
     && touch database/database.sqlite \
