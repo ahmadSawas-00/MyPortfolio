@@ -1,0 +1,16 @@
+{
+    "Backend Engineer & API Architect": "Arka Uç Mühendisi ve API Mimarı",
+    "intro_text": "3 yılı aşkın deneyime sahip Bilgisayar Bilimleri öğrencisi (5. sınıf). Arka uç sistem mimarisi, karmaşık veritabanı tasarımı ve yüksek performanslı API'ler konusunda uzmanlaşmıştır. ICPC 2025'te Mansiyon Ödülü.",
+    "Technical_Arsenal": "Teknolojiler",
+    "Featured_Projects": "Öne Çıkan Projeler",
+    "Technical_Challenge": "Teknik Zorluk",
+    "Architecture_Solution": "Mimari Çözüm",
+    "View Repository": "Depoyu Görüntüle",
+    "AI HR Assistant": "Yapay Zeka İK Asistanı",
+    "Ask me about Ahmad's skills": "Bana yeteneklerini sorun",
+    "bot_welcome": "Hoş geldiniz! Ben Ahmad'ın özgeçmişiyle eğitilmiş yapay zeka asistanıyım. Arka Uç Geliştiricisi mi arıyorsunuz? Bana deneyimlerini sorun!",
+    "bot_placeholder": "Örn: Veritabanı deneyiminden bahset...",
+    "Send": "Gönder",
+    "bot_typing": "Ahmad'ın verilerine göre yanıt veriyor...",
+    "bot_error": "Bağlantı hatası."
+}

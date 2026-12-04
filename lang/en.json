@@ -1,0 +1,16 @@
+{
+    "Backend Engineer & API Architect": "Backend Engineer & API Architect",
+    "intro_text": "Computer Science student (5th year) with over 3 years of experience. Specializing in backend systems architecture, complex database design, and high-performance APIs. Honorable Mention at ICPC 2025.",
+    "Technical_Arsenal": "Technologies",
+    "Featured_Projects": "Featured Projects",
+    "Technical_Challenge": "Technical Challenge",
+    "Architecture_Solution": "Architecture Solution",
+    "View Repository": "View Repository",
+    "AI HR Assistant": "AI HR Assistant",
+    "Ask me about Ahmad's skills": "Ask me about Ahmad's skills",
+    "bot_welcome": "Welcome! I'm the AI assistant trained on Ahmad's resume. Ask me about his experience!",
+    "bot_placeholder": "Ex: Tell me about his DB experience...",
+    "Send": "Send",
+    "bot_typing": "Replying based on Ahmad's data...",
+    "bot_error": "Connection error."
+}
